@@ -1,0 +1,1271 @@
+{
+  "meta": {
+    "date": "2026-12-18",
+    "total_matches": 42,
+    "generated_at": "2026-12-18T22:42:27.253460+00:00",
+    "source": "messisporat.com",
+    "timezone": "+00:00"
+  },
+  "matches": [
+    {
+      "match_id": 4921271,
+      "competition": {
+        "id": 7181,
+        "name": "كأس العراق - تصفيات",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7181"
+      },
+      "home_team": {
+        "name": "أمانة بغداد",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=8249",
+        "color": "#c7d0d8",
+        "score": 0
+      },
+      "away_team": {
+        "name": "الشرطة",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=8246",
+        "color": "#1C6D4A",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T11:00",
+        "end": "2026-12-17T13:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4891615,
+      "competition": {
+        "id": 561,
+        "name": "الدرجة الأولى",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=561"
+      },
+      "home_team": {
+        "name": "Mes Shahr-E Babak",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=54486",
+        "color": "#c7d0d8",
+        "score": 0
+      },
+      "away_team": {
+        "name": "Shams Azar Qazvin",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=69116",
+        "color": "#7f97ab",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T11:30",
+        "end": "2026-12-17T13:30",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4891617,
+      "competition": {
+        "id": 561,
+        "name": "الدرجة الأولى",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=561"
+      },
+      "home_team": {
+        "name": "نساجي مازاندران",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=45807",
+        "color": "#0040FF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "تراکتورسازي",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=9353",
+        "color": "#FF0000",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T11:30",
+        "end": "2026-12-17T13:30",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4921273,
+      "competition": {
+        "id": 7181,
+        "name": "كأس العراق - تصفيات",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7181"
+      },
+      "home_team": {
+        "name": "الحدود",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=22796",
+        "color": "#c7d0d8",
+        "score": 0
+      },
+      "away_team": {
+        "name": "زاخو",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=11273",
+        "color": "#E1141C",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T12:45",
+        "end": "2026-12-17T14:45",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4906078,
+      "competition": {
+        "id": 5836,
+        "name": "كأس جلالة السلطان المعظم - ربع النهائي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=5836"
+      },
+      "home_team": {
+        "name": "صحار",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=12272",
+        "color": "#339900",
+        "score": 0
+      },
+      "away_team": {
+        "name": "النهضة",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=12184",
+        "color": "#009555",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T12:50",
+        "end": "2026-12-17T14:50",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4921801,
+      "competition": {
+        "id": 559,
+        "name": "الدوري الليبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=559"
+      },
+      "home_team": {
+        "name": "الأفريقي",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=93007",
+        "color": "#c7d0d8",
+        "score": 0
+      },
+      "away_team": {
+        "name": "الصداقة",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=55471",
+        "color": "#7f97ab",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T13:00",
+        "end": "2026-12-17T15:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4891613,
+      "competition": {
+        "id": 561,
+        "name": "الدرجة الأولى",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=561"
+      },
+      "home_team": {
+        "name": "شارداري أراك",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=26812",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "سباهان",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=9356",
+        "color": "#EFB339",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T13:30",
+        "end": "2026-12-17T15:30",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4921274,
+      "competition": {
+        "id": 7181,
+        "name": "كأس العراق - تصفيات",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7181"
+      },
+      "home_team": {
+        "name": "النجف",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=11281",
+        "color": "#c7d0d8",
+        "score": 0
+      },
+      "away_team": {
+        "name": "دهوك",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=11272",
+        "color": "#FFFF00",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T14:15",
+        "end": "2026-12-17T16:15",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4789395,
+      "competition": {
+        "id": 649,
+        "name": "الدوري السعودي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=649"
+      },
+      "home_team": {
+        "name": "الاتحاد",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=8593",
+        "color": "#F9E71A",
+        "score": 0
+      },
+      "away_team": {
+        "name": "الرياض",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=12135",
+        "color": "#FF0000",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T14:45",
+        "end": "2026-12-17T16:45",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4906079,
+      "competition": {
+        "id": 5836,
+        "name": "كأس جلالة السلطان المعظم - ربع النهائي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=5836"
+      },
+      "home_team": {
+        "name": "نادي عمان",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=12182",
+        "color": "#D9D9D9",
+        "score": 0
+      },
+      "away_team": {
+        "name": "السيب",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=12181",
+        "color": "#FDF02E",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T15:10",
+        "end": "2026-12-17T17:10",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4884306,
+      "competition": {
+        "id": 5473,
+        "name": "الدوري الكويتي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=5473"
+      },
+      "home_team": {
+        "name": "السالمية",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=10291",
+        "color": "#66CCFF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "العربي",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=10297",
+        "color": "#1A8E3E",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T15:45",
+        "end": "2026-12-17T17:45",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4789397,
+      "competition": {
+        "id": 649,
+        "name": "الدوري السعودي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=649"
+      },
+      "home_team": {
+        "name": "أبها",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=14898",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "الهلال",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=5457",
+        "color": "#0855B3",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T16:00",
+        "end": "2026-12-17T18:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4903369,
+      "competition": {
+        "id": 564,
+        "name": "الدوري السوري الممتاز",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=564"
+      },
+      "home_team": {
+        "name": "قامشلي سبورت",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=97428",
+        "color": "#c7d0d8",
+        "score": 0
+      },
+      "away_team": {
+        "name": "الحرية",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=8771",
+        "color": "#7f97ab",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T16:00",
+        "end": "2026-12-17T18:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4923823,
+      "competition": {
+        "id": 8497,
+        "name": "درع التحدي الإماراتي القطري - النهائي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=8497"
+      },
+      "home_team": {
+        "name": "شباب الاهلي",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=8347",
+        "color": "#CC0000",
+        "score": 0
+      },
+      "away_team": {
+        "name": "الشمال",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=7081",
+        "color": "#CC0000",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T16:00",
+        "end": "2026-12-17T18:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4921272,
+      "competition": {
+        "id": 7181,
+        "name": "كأس العراق - تصفيات",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7181"
+      },
+      "home_team": {
+        "name": "القاسم",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=57093",
+        "color": "#c7d0d8",
+        "score": 0
+      },
+      "away_team": {
+        "name": "النفط",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=11275",
+        "color": "#008026",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T16:30",
+        "end": "2026-12-17T18:30",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4887729,
+      "competition": {
+        "id": 59,
+        "name": "كأس هولندا - الدور 2",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=59"
+      },
+      "home_team": {
+        "name": "نيميخين",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=700",
+        "color": "#DD2B29",
+        "score": 0
+      },
+      "away_team": {
+        "name": "إكسيلسيور 31",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=26935",
+        "color": "#7f97ab",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T17:45",
+        "end": "2026-12-17T19:45",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4906049,
+      "competition": {
+        "id": 13,
+        "name": "كأس ملك إسبانيا - الدور 3",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=13"
+      },
+      "home_team": {
+        "name": "تنريفة",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=160",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "أندورا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=9256",
+        "color": "#0D59AB",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T18:00",
+        "end": "2026-12-17T20:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4906050,
+      "competition": {
+        "id": 13,
+        "name": "كأس ملك إسبانيا - الدور 3",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=13"
+      },
+      "home_team": {
+        "name": "سبورتينج خيخون",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=153",
+        "color": "#D04746",
+        "score": 0
+      },
+      "away_team": {
+        "name": "قادش",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=163",
+        "color": "#FFFF00",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T18:00",
+        "end": "2026-12-17T20:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4898861,
+      "competition": {
+        "id": 75,
+        "name": "كأس البرتغال - الدور 5",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=75"
+      },
+      "home_team": {
+        "name": "بورتو",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=887",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "أونياو ليريا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=902",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T19:00",
+        "end": "2026-12-17T21:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4747193,
+      "competition": {
+        "id": 3,
+        "name": "ليغ تو",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=3"
+      },
+      "home_team": {
+        "name": "سالفورد سيتي",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=22047",
+        "color": "#FF0000",
+        "score": 0
+      },
+      "away_team": {
+        "name": "كرو",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=48",
+        "color": "#660D0B",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828834,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "برايتون",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=38",
+        "color": "#20429D",
+        "score": 0
+      },
+      "away_team": {
+        "name": "باناثينيكوس",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1022",
+        "color": "#01564F",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828835,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "روغورجينة",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=49773",
+        "color": "#2F8C62",
+        "score": 0
+      },
+      "away_team": {
+        "name": "سبورتينج براغا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=895",
+        "color": "#FF0000",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828836,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "هارت اوف ميدلوثيان",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=759",
+        "color": "#54243A",
+        "score": 0
+      },
+      "away_team": {
+        "name": "أيه.أي. بافوس",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=2273",
+        "color": "#1D90DD",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828837,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "كوبنهاجن",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1824",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "أونيفرسيتاتيا كرايوفا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=2048",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828838,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "تون",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1147",
+        "color": "#B7012D",
+        "score": 0
+      },
+      "away_team": {
+        "name": "سيسكا - صوفيا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=2276",
+        "color": "#BD0F21",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828839,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "بران بيرغن",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1982",
+        "color": "#DF0000",
+        "score": 0
+      },
+      "away_team": {
+        "name": "غينت",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1174",
+        "color": "#0C468E",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828840,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "آرهوس",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1831",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "إنتر إسكالديس",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=6913",
+        "color": "#0023D1",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828841,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "فرايبورج",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=354",
+        "color": "#F6F4F4",
+        "score": 0
+      },
+      "away_team": {
+        "name": "سبيريس كاوناس",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=29716",
+        "color": "#006600",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828842,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "سابورتالو",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=14390",
+        "color": "#FF0000",
+        "score": 0
+      },
+      "away_team": {
+        "name": "يابلونك",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1800",
+        "color": "#4A9581",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828843,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "طرابزون سبور",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=950",
+        "color": "#590626",
+        "score": 0
+      },
+      "away_team": {
+        "name": "النجم الأحمر",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=8957",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828844,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "كايرات ألماتي",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=10564",
+        "color": "#000000",
+        "score": 0
+      },
+      "away_team": {
+        "name": "تفينتي",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=696",
+        "color": "#D10000",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828845,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "كوبيون بالوسورا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1935",
+        "color": "#FFEF2F",
+        "score": 0
+      },
+      "away_team": {
+        "name": "نوردشيللان",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1827",
+        "color": "#B21911",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828846,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "ريجا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=29362",
+        "color": "#0000CC",
+        "score": 0
+      },
+      "away_team": {
+        "name": "بوراك بانيالوكا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=7528",
+        "color": "#E7001E",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828847,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "هايدوك سبليت",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=2249",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "ميتييلاند",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1823",
+        "color": "#000000",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828848,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "سينت ترويدن",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1185",
+        "color": "#FFEA00",
+        "score": 0
+      },
+      "away_team": {
+        "name": "لوغانو",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1155",
+        "color": "#000000",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828849,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "ميالبو سولفسبورغ",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=1906",
+        "color": "#FAE567",
+        "score": 0
+      },
+      "away_team": {
+        "name": "أتالانتا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=232",
+        "color": "#0054A8",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828850,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "لينكولن ريد امبس",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=16037",
+        "color": "#FF0000",
+        "score": 0
+      },
+      "away_team": {
+        "name": "موناكو",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=471",
+        "color": "#F90643",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4828851,
+      "competition": {
+        "id": 7685,
+        "name": "دوري المؤتمر الأوروبي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=7685"
+      },
+      "home_team": {
+        "name": "خيتافي",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=140",
+        "color": "#063BA1",
+        "score": 0
+      },
+      "away_team": {
+        "name": "أياكس",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=690",
+        "color": "#EB2B3B",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4887227,
+      "competition": {
+        "id": 9,
+        "name": "كأس الكاراباو - ربع النهائي",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=9"
+      },
+      "home_team": {
+        "name": "إيفرتون",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=107",
+        "color": "#0237AB",
+        "score": 0
+      },
+      "away_team": {
+        "name": "فليتوود تاون",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=126",
+        "color": "#A7010F",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4906028,
+      "competition": {
+        "id": 13,
+        "name": "كأس ملك إسبانيا - الدور 3",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=13"
+      },
+      "home_team": {
+        "name": "ريال مدريد",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=131",
+        "color": "#FFFFFF",
+        "score": 0
+      },
+      "away_team": {
+        "name": "ريال أفيلا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=18056",
+        "color": "#7f97ab",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4906037,
+      "competition": {
+        "id": 13,
+        "name": "كأس ملك إسبانيا - الدور 3",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=13"
+      },
+      "home_team": {
+        "name": "أتلتيك بلباو",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=144",
+        "color": "#FF0000",
+        "score": 0
+      },
+      "away_team": {
+        "name": "غرناطة",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=159",
+        "color": "#F5F5F5",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:00",
+        "end": "2026-12-17T22:00",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    },
+    {
+      "match_id": 4898862,
+      "competition": {
+        "id": 75,
+        "name": "كأس البرتغال - الدور 5",
+        "logo": "https://www.messisporat.com/assets/images/cup-logo/cup-logo.php?id=75"
+      },
+      "home_team": {
+        "name": "تونديلا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=6470",
+        "color": "#FFF942",
+        "score": 0
+      },
+      "away_team": {
+        "name": "بنفيكا",
+        "logo": "https://www.messisporat.com/assets/images/team-logo/team-logo.php?id=888",
+        "color": "#FF0000",
+        "score": 0
+      },
+      "time": {
+        "start": "2026-12-17T20:45",
+        "end": "2026-12-17T22:45",
+        "current_minute": -1,
+        "timezone": "+00:00"
+      },
+      "status": {
+        "code": "SCHEDULED",
+        "text_ar": "لم تبدأ"
+      }
+    }
+  ]
+}
